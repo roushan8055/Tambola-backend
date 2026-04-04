@@ -5,7 +5,7 @@ const cors = require("cors");
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
 
-const User = require("./models/User");
+const User = require("./models/user");
 const Ticket = require("./models/Ticket");
 const Game = require("./models/Game");
 const Winner = require("./models/Winner");
