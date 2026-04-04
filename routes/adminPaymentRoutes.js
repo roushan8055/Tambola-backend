@@ -1,7 +1,7 @@
 const express = require("express");
 const PaymentRequest = require("../models/PaymentRequest");
 const WithdrawRequest = require("../models/WithdrawRequest");
-const User = require("../models/User");
+const User = require("../models/user");
 const { verifyToken, verifyAdmin } = require("../middleware/authMiddleware");
 
 const router = express.Router();
