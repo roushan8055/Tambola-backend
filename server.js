@@ -96,7 +96,10 @@ app.get("/fix-old-tickets", async (req, res) => {
   }
 });
 
-app.use(cors());
+app.use(cors({
+  origin: ["https://your-frontend-domain.netlify.app"], // allow frontend
+  credentials: true, // if you use cookies/auth
+}));
 app.use(express.json());
 
 app.use("/user", userPaymentRoutes);
